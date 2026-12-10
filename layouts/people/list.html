@@ -1,62 +1,7 @@
-﻿{{ define "main" }}
-{{ $isEn := eq .Site.Language.Lang "en" }}
+{{ define "main" }}
 <div class="container">
-  <div class="people-overview">
-    {{ if $isEn }}
-      <p class="people-overview-intro">The lab brings together researchers and collaborators with complementary expertise in zoology, herpetology, movement ecology, conservation and biodiversity management.</p>
-    {{ else }}
-      <p class="people-overview-intro">Il laboratorio riunisce ricercatrici, ricercatori e collaboratori con competenze complementari in zoologia, erpetologia, ecologia del movimento, conservazione e gestione della biodiversità.</p>
-    {{ end }}
-
-    <div class="people-role-grid">
-      <section class="people-role-box people-role-box-lead">
-        <h2>{{ if $isEn }}Principal Investigator{{ else }}Responsabile del laboratorio{{ end }}</h2>
-        <a href="{{ relLangURL "people/vignoli/" }}" class="people-role-name">Leonardo Vignoli</a>
-        <p>{{ if $isEn }}Associate Professor of Zoology{{ else }}Professore Associato di Zoologia{{ end }}</p>
-      </section>
-
-      <section class="people-role-box">
-        <h2>{{ if $isEn }}Postdoctoral Researchers{{ else }}Post-doc{{ end }}</h2>
-        <ul>
-          <li><a href="{{ relLangURL "people/pardo/" }}">Claudio Pardo</a><span>{{ if $isEn }}ecotoxicology, colorimetry{{ else }}ecotossicologia, colorimetria{{ end }}</span></li>
-          <li><a href="{{ relLangURL "people/nesi/" }}">Priscilla Nesi</a><span>{{ if $isEn }}biologging, herpetology{{ else }}biologging, erpetologia{{ end }}</span></li>
-        </ul>
-      </section>
-
-      <section class="people-role-box">
-        <h2>{{ if $isEn }}PhD Students{{ else }}Dottorandi{{ end }}</h2>
-        <ul>
-          <li><a href="{{ relLangURL "people/calo/" }}">Fabrizio Calò</a><span>{{ if $isEn }}Mediterranean reptiles, interspecific interactions{{ else }}rettili mediterranei, interazioni interspecifiche{{ end }}</span></li>
-          <li><a href="{{ relLangURL "people/guasconi/" }}">Mirko Guasconi</a><span>{{ if $isEn }}morphometrics, trophic ecology, diet{{ else }}morfometria, ecologia trofica, dieta{{ end }}</span></li>
-          <li><a href="{{ relLangURL "people/scalera/" }}">Riccardo Scalera</a><span>conservation policy, IAS management</span></li>
-          <li><a href="{{ relLangURL "people/sioumpoura/" }}">Katerina Sioumpoura</a><span>{{ if $isEn }}functional ecology, conservation{{ else }}ecologia funzionale, conservazione{{ end }}</span></li>
-        </ul>
-      </section>
-
-      <section class="people-role-box">
-        <h2>{{ if $isEn }}External Collaborators{{ else }}Collaboratori esterni{{ end }}</h2>
-        <ul>
-          <li><a href="{{ relLangURL "people/roscetti/" }}">Cecilia Roscetti</a><span>{{ if $isEn }}thermal ecology, herpetology{{ else }}ecologia termica, erpetologia{{ end }}</span></li>
-        </ul>
-      </section>
-
-      <section class="people-role-box">
-        <h2>{{ if $isEn }}Former Collaborators{{ else }}Ex-Collaboratori{{ end }}</h2>
-        <ul>
-          <li><a href="{{ relLangURL "people/gambioli/" }}">Benedetta Gambioli</a><span>{{ if $isEn }}herpetology, island conservation{{ else }}erpetologia, conservazione insulare{{ end }}</span></li>
-          <li><a href="{{ relLangURL "people/guidotti/" }}">Matteo Guidotti</a><span>{{ if $isEn }}bird ecology, conservation biology{{ else }}ecologia degli uccelli, biologia della conservazione{{ end }}</span></li>
-        </ul>
-      </section>
-    </div>
-  </div>
-
-  {{ with .Content }}
-    <div class="people-summary">
-      {{ . }}
-    </div>
-  {{ end }}
-
   <div class="row">
+    {{/* Weights: lab lead, postdocs, PhD students, former collaborators; alphabetical by surname within each group. Keep both languages aligned. */}}
     {{ range .Pages.ByWeight }}
       <div class="col-md-4 col-sm-6" style="margin-bottom:24px;">
         <div class="post-preview" style="border:1px solid #eee; border-radius:12px; padding:16px;">
@@ -71,11 +16,6 @@
           </h3>
           {{ with .Params.role }}
             <p class="people-card-role">{{ . }}</p>
-          {{ end }}
-          {{ with .Params.keywords }}
-            <div class="people-card-keywords">
-              {{ range first 3 . }}<span>{{ . }}</span>{{ end }}
-            </div>
           {{ end }}
         </div>
       </div>

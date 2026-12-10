@@ -1,0 +1,33 @@
+{{ $isIt := eq .Language.Lang "it" }}
+{{ $posts := where .Site.RegularPages "Section" "post" }}
+{{ $coverage := hugo.Data.eolizard_press | append hugo.Data.bombina_press }}
+{{ $coveredURLs := slice }}
+<section class="press-coverage">
+  <div class="press-grid">
+    {{ range $posts.ByDate.Reverse }}
+      {{ $post := . }}
+      {{ with .Params.externalLink }}{{ $coveredURLs = $coveredURLs | append . }}{{ end }}
+      <a class="press-card" href="{{ .RelPermalink }}">
+        <span class="press-card-image"><img src="{{ .Params.image | relURL }}" alt="" loading="lazy" decoding="async"></span>
+        <span class="press-card-body">
+          <strong>{{ .Title }}</strong>
+          <small>{{ .Date.Format "02/01/2006" }} · {{ .Params.subtitle }}</small>
+          <small>{{ .Plain | truncate 180 }}</small>
+          {{ range $coverage }}
+            {{ if eq .url $post.Params.externalLink }}<small>{{ .title }} — {{ .description }}</small>{{ end }}
+          {{ end }}
+          <span class="press-card-link">{{ if $isIt }}Leggi l’approfondimento{{ else }}Read the full story{{ end }} →</span>
+        </span>
+      </a>
+    {{ end }}
+    {{ range $coverage }}
+      {{ if not (in $coveredURLs .url) }}
+        {{ partial "press-card.html" (dict "item" . "lang" $.Language.Lang) }}
+      {{ end }}
+    {{ end }}
+  </div>
+  <p class="press-source">
+    {{ if $isIt }}Rassegna stampa LIFE EOLIZARD tratta dal{{ else }}LIFE EOLIZARD media coverage sourced from the{{ end }}
+    <a href="https://associazionetriton.it/progetti/life-eolizard-salvaguardia-lucertola-eolie/" target="_blank" rel="noopener">{{ if $isIt }}sito LIFE EOLIZARD di Triton ETS{{ else }}Triton ETS LIFE EOLIZARD website{{ end }}</a>.
+  </p>
+</section>

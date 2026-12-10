@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Katerina Sioumpoura"
 role: "PhD student"
 keywords:
@@ -6,7 +6,7 @@ keywords:
   - "conservation"
   - "morphology"
   - "ecological performance"
-weight: 7
+weight: 8
 image: "/img/people/sioumpoura.jpg"
 ---
 

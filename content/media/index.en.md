@@ -1,10 +1,9 @@
 ---
-title: "Media coverage"
-description: "Press coverage, TV features and interviews about LEC Lab activities and conservation projects including LIFE EOLIZARD and Apennine yellow-bellied toad."
-summary: "Articles, interviews and broadcasts covering the laboratory's activities and the LIFE EOLIZARD project."
+title: "News & media"
+description: "Lab news, articles, interviews and TV features about our research and conservation activities."
+summary: "Lab news, articles, interviews and TV features about our research and conservation activities."
+layout: "news-media"
 draft: false
 ---
 
-A selection of articles, interviews and broadcasts covering the laboratory's activities and the LIFE EOLIZARD project.
-
-{{< press-coverage >}}
+Lab news, articles, interviews and TV features about our research and conservation activities.

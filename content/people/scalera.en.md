@@ -6,7 +6,7 @@ keywords:
   - "invasive species"
   - "IAS management"
   - "biodiversity"
-weight: 6
+weight: 7
 image: "/img/people/scalera.jpg"
 ---
 

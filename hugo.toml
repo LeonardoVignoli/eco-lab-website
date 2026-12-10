@@ -117,14 +117,9 @@ title = "LEC - Lab for Ecology & Conservation"
   weight = 4
 
   [[languages.it.menu.main]]
-  name = "News"
-  url = "/categories/news/"
-  weight = 5
-
-  [[languages.it.menu.main]]
-  name = "Dicono di noi"
+  name = "News e media"
   pageRef = "/media"
-  weight = 6
+  weight = 5
 
 [languages.en]
 locale = "en"
@@ -152,15 +147,10 @@ title = "LEC - Lab for Ecology & Conservation"
   pageRef = "/opportunities"
   weight = 4
 
-  [[languages.en.menu.main]] 
-  name = "News"
-  url = "/categories/news/"
-  weight = 5
-
   [[languages.en.menu.main]]
-  name = "Media"
+  name = "News & media"
   pageRef = "/media"
-  weight = 6
+  weight = 5
 
 
   #Enable wechat pay & alipay to allow readers send reward money if they like the articles 

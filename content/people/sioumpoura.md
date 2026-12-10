@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Katerina Sioumpoura"
 role: "Dottoranda"
 keywords:
@@ -6,7 +6,7 @@ keywords:
   - "conservazione"
   - "morfologia"
   - "performance ecologica"
-weight: 7
+weight: 8
 image: "/img/people/sioumpoura.jpg"
 ---
 
