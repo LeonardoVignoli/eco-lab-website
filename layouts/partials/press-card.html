@@ -3,8 +3,8 @@
     <img src="{{ .item.image | safeURL }}" alt="" loading="lazy" decoding="async">
   </span>
   <span class="press-card-body">
-    <strong>{{ .item.title }}</strong>
-    <small>{{ .item.description }}</small>
+    <strong>{{ if and (eq .lang "en") .item.title_en }}{{ .item.title_en }}{{ else }}{{ .item.title }}{{ end }}</strong>
+    <small>{{ if and (eq .lang "en") .item.description_en }}{{ .item.description_en }}{{ else }}{{ .item.description }}{{ end }}</small>
     <span class="press-card-link">{{ if eq .lang "it" }}Apri l'articolo{{ else }}Open article{{ end }} ↗</span>
   </span>
 </a>
