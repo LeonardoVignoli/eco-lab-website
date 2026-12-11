@@ -3,6 +3,13 @@
 {{ $coverage := hugo.Data.eolizard_press | append hugo.Data.bombina_press }}
 {{ $coveredURLs := slice }}
 <section class="press-coverage">
+  {{ partial "eolizard-updates.html" . }}
+  <aside class="eolizard-video-teaser">
+    <div><h2>{{ if $isIt }}LIFE EOLIZARD in video{{ else }}LIFE EOLIZARD on video{{ end }}</h2>
+    <p>{{ if $isIt }}Nove video di Triton World raccontano le attività del progetto, dal lavoro sugli scogli al Bioparco di Roma.{{ else }}Nine Triton World videos follow the project, from fieldwork on the islets to Bioparco di Roma.{{ end }}</p></div>
+    <a href="{{ "projects/eolizard/" | relLangURL }}#video-dal-progetto">{{ if $isIt }}Guarda i video{{ else }}Watch the videos{{ end }} →</a>
+  </aside>
+  <h2>{{ if $isIt }}Altre notizie e rassegna stampa{{ else }}More news and media coverage{{ end }}</h2>
   <div class="press-grid">
     {{ range $posts.ByDate.Reverse }}
       {{ $post := . }}

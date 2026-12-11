@@ -76,6 +76,8 @@ LIFE EOLIZARD brings together expertise in conservation, ecology, genetics and l
 
 {{< eolizard-logos >}}
 
+{{< eolizard-videos >}}
+
 ## Gallery
 {{< gallery folder="img/projects/eolizard" limit="5" galleryUrl="projects/eolizard/gallery/" >}}
 

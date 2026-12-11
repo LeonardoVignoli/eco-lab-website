@@ -3,6 +3,7 @@
 {{ $remaining := after 6 $items }}
 
 <section class="press-coverage">
+  {{ partial "eolizard-updates.html" .Page }}
   <p class="press-coverage-intro">
     {{ if eq .Page.Language.Lang "it" }}
       Una selezione di articoli e servizi dedicati al progetto LIFE EOLIZARD.

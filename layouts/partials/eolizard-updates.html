@@ -1,0 +1,24 @@
+{{ $lang := .Language.Lang }}
+{{ with hugo.Data.eolizard_updates }}
+<section class="eolizard-updates" aria-labelledby="eolizard-updates-title">
+  <p class="eolizard-updates-label">{{ if eq $lang "it" }}In evidenza · Dicembre 2026{{ else }}Featured · December 2026{{ end }}</p>
+  <h2 id="eolizard-updates-title">{{ index .title $lang }}</h2>
+  <div class="press-grid">
+    {{ range .featured }}
+      <a class="press-card eolizard-featured-card" href="{{ .url | safeURL }}" target="_blank" rel="noopener">
+        <span class="eolizard-featured-image"><img src="{{ .image | safeURL }}" alt="{{ if eq $lang "it" }}Lucertola delle Eolie{{ else }}Aeolian wall lizard{{ end }}" loading="lazy" decoding="async"></span>
+        <span class="press-card-body">
+          <small class="eolizard-featured-source">{{ .source }} · {{ .date }}</small>
+          <strong>{{ index .title $lang }}</strong>
+          <small>{{ index .description $lang }}</small>
+          <span class="press-card-link">{{ if eq $lang "it" }}Leggi su{{ else }}Read on{{ end }} {{ .source }} ↗</span>
+        </span>
+      </a>
+    {{ end }}
+  </div>
+  <details class="eolizard-related">
+    <summary>{{ if eq $lang "it" }}La stessa notizia su altre 5 testate{{ else }}The same story in 5 other publications{{ end }}</summary>
+    <ul>{{ range .related }}<li><a href="{{ .url | safeURL }}" target="_blank" rel="noopener">{{ .source }} ↗</a></li>{{ end }}</ul>
+  </details>
+</section>
+{{ end }}

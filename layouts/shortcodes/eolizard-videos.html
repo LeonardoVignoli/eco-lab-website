@@ -1,0 +1,24 @@
+{{ $isIt := eq .Page.Language.Lang "it" }}
+{{ $playlist := "PLnn86XsLBB2tInzepJAtdqsq9nGolIjsZ" }}
+<section class="eolizard-videos" id="video-dal-progetto" aria-labelledby="eolizard-videos-title">
+  <h2 id="eolizard-videos-title">{{ if $isIt }}Video dal progetto{{ else }}Project videos{{ end }}</h2>
+  <p>{{ if $isIt }}Il racconto di LIFE EOLIZARD attraverso i video di Triton World: ricerca sul campo, allevamento conservazionistico e divulgazione. Video in italiano.{{ else }}LIFE EOLIZARD through the videos of Triton World: field research, conservation breeding and public engagement. Videos in Italian.{{ end }}</p>
+  {{ range first 1 hugo.Data.eolizard_videos }}
+    <figure class="project-video eolizard-video-featured">
+      <div class="project-video-player">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ .id }}" title="{{ .title }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <figcaption><strong>{{ .title }}</strong> · Triton World · <a href="https://www.youtube.com/watch?v={{ .id }}&amp;list={{ $playlist }}" target="_blank" rel="noopener noreferrer">{{ if $isIt }}Guarda su YouTube{{ else }}Watch on YouTube{{ end }} ↗</a></figcaption>
+    </figure>
+  {{ end }}
+  <div class="eolizard-video-grid">
+    {{ range after 1 hugo.Data.eolizard_videos }}
+      <a class="eolizard-video-card" href="https://www.youtube.com/watch?v={{ .id }}&amp;list={{ $playlist }}" target="_blank" rel="noopener noreferrer">
+        <span class="eolizard-video-thumbnail"><img src="{{ .thumbnail | safeURL }}" alt="" loading="lazy" decoding="async"><span class="eolizard-video-play" aria-hidden="true">▶</span></span>
+        <strong>{{ .title }}</strong>
+        <span>{{ if $isIt }}Guarda su YouTube{{ else }}Watch on YouTube{{ end }} ↗</span>
+      </a>
+    {{ end }}
+  </div>
+  <p class="eolizard-playlist-link"><a href="https://www.youtube.com/playlist?list={{ $playlist }}" target="_blank" rel="noopener noreferrer">{{ if $isIt }}Apri la playlist completa di Triton World{{ else }}Open the full Triton World playlist{{ end }} ↗</a></p>
+</section>

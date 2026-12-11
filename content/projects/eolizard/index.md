@@ -76,6 +76,8 @@ LIFE EOLIZARD riunisce competenze di conservazione, ecologia, genetica e gestion
 
 {{< eolizard-logos >}}
 
+{{< eolizard-videos >}}
+
 ## Galleria
 {{< gallery folder="img/projects/eolizard" limit="5" galleryUrl="projects/eolizard/gallery/" >}}
 
