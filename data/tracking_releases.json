@@ -1,0 +1,26 @@
+[
+  {
+    "video": "video/tracking/rilascio-rospo-01.mp4",
+    "poster": "img/video/rilascio-rospo-01.jpg",
+    "caption": {
+      "it": "Rospo con dispositivo sul dorso che si sposta su un tronco dopo il rilascio.",
+      "en": "Toad with a device on its back moving along a log after release."
+    }
+  },
+  {
+    "video": "video/tracking/rilascio-rospo-02.mp4",
+    "poster": "img/video/rilascio-rospo-02.jpg",
+    "caption": {
+      "it": "Rilascio di un rospo dopo l’applicazione del dispositivo, seguito dai primi movimenti tra i tronchi.",
+      "en": "Release of a toad after device attachment, followed by its first movements among logs."
+    }
+  },
+  {
+    "video": "video/tracking/rilascio-rospo-03.mp4",
+    "poster": "img/video/rilascio-rospo-03.jpg",
+    "caption": {
+      "it": "Rilascio di un rospo e spostamento tra rami e legno morto.",
+      "en": "Release of a toad and movement among branches and dead wood."
+    }
+  }
+]

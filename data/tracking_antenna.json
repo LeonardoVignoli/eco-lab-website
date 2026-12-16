@@ -1,0 +1,18 @@
+[
+  {
+    "video": "video/tracking/radiotracking-priscilla-01.mp4",
+    "poster": "img/video/radiotracking-priscilla-01.jpg",
+    "caption": {
+      "it": "L’antenna direzionale viene orientata durante gli spostamenti sul campo per ricercare il segnale radio.",
+      "en": "The directional antenna is oriented while moving through the field to search for the radio signal."
+    }
+  },
+  {
+    "video": "video/tracking/radiotracking-priscilla-02.mp4",
+    "poster": "img/video/radiotracking-priscilla-02.jpg",
+    "caption": {
+      "it": "Utilizzo di antenna, ricevitore e cuffie durante il radiotracciamento.",
+      "en": "Use of an antenna, receiver and headphones during radio tracking."
+    }
+  }
+]

@@ -11,7 +11,6 @@
     <button class="project-filter" type="button" data-news-filter="other" aria-pressed="false">{{ if $isIt }}Altre ricerche{{ else }}Other research{{ end }}</button>
   </div>
   <p class="news-filter-status" data-news-status role="status" aria-live="polite"></p>
-  <div data-news-item data-news-category="eolizard">{{ partial "eolizard-updates.html" . }}</div>
   <aside class="eolizard-video-teaser" data-news-item data-news-category="eolizard">
     <div><h2>{{ if $isIt }}LIFE EOLIZARD in video{{ else }}LIFE EOLIZARD on video{{ end }}</h2>
     <p>{{ if $isIt }}Nove video di Triton World raccontano le attività del progetto, dal lavoro sugli scogli al Bioparco di Roma.{{ else }}Nine Triton World videos follow the project, from fieldwork on the islets to Bioparco di Roma.{{ end }}</p></div>
@@ -19,11 +18,28 @@
   </aside>
   <h2 data-news-archive-heading>{{ if $isIt }}Notizie e aggiornamenti{{ else }}News and updates{{ end }}</h2>
   <div class="press-grid" data-news-archive>
-    {{ range $posts.ByDate.Reverse }}
-      {{ $post := . }}
+    {{ $entries := slice }}
+    {{ range $posts }}
       {{ with .Params.externalLink }}{{ $coveredURLs = $coveredURLs | append . }}{{ end }}
-      <a class="press-card" href="{{ .RelPermalink }}" data-news-item data-news-category="{{ delimit (.Params.news_topics | default (slice "other")) " " }}">
-        <span class="press-card-image"><img src="{{ .Params.image | relURL }}" alt="" loading="lazy" decoding="async"></span>
+      {{ $entries = $entries | append (dict "date" (.Date.Format "2006-01-02") "page" .) }}
+    {{ end }}
+    {{ range $coverage }}
+      {{ if not (in $coveredURLs .url) }}
+        {{ $entries = $entries | append (dict "date" (.date | default "0000-00-00") "item" .) }}
+      {{ end }}
+    {{ end }}
+    {{ range $i, $feature := hugo.Data.eolizard_updates.featured }}
+      {{ $parts := split .date "/" }}
+      {{ $date := printf "%s-%s-%s" (index $parts 2) (index $parts 1) (index $parts 0) }}
+      {{ $item := dict "title" (index .title $.Language.Lang) "description" (index .description $.Language.Lang) "image" .image "url" .url "date" $date "source" .source "display_date" .date "featured" true "news_topics" (slice "eolizard") }}
+      {{ if eq $i 0 }}{{ $item = merge $item (dict "related" hugo.Data.eolizard_updates.related "group_title" (index hugo.Data.eolizard_updates.title $.Language.Lang)) }}{{ end }}
+      {{ $entries = $entries | append (dict "date" $date "item" $item) }}
+    {{ end }}
+    {{ range sort $entries "date" "desc" }}
+      {{ with .page }}
+      {{ $post := . }}
+      <a class="press-card" href="{{ .RelPermalink }}" data-news-date="{{ .Date.Format "2006-01-02" }}" data-news-item data-news-category="{{ delimit (.Params.news_topics | default (slice "other")) " " }}">
+        <span class="press-card-image{{ if eq .Params.image_fit "contain" }} news-image-contain{{ end }}"><img src="{{ .Params.image | relURL }}" alt="" loading="lazy" decoding="async"></span>
         <span class="press-card-body">
           <strong>{{ .Title }}</strong>
           <small>{{ .Date.Format "02/01/2006" }} · {{ .Params.subtitle }}</small>
@@ -34,10 +50,8 @@
           <span class="press-card-link">{{ if $isIt }}Leggi l’approfondimento{{ else }}Read the full story{{ end }} →</span>
         </span>
       </a>
-    {{ end }}
-    {{ range $coverage }}
-      {{ if not (in $coveredURLs .url) }}
-        {{ partial "press-card.html" (dict "item" . "lang" $.Language.Lang "category" (delimit (.news_topics | default (slice "other")) " ")) }}
+      {{ else }}
+        {{ partial "press-card.html" (dict "item" .item "lang" $.Language.Lang "category" (delimit (.item.news_topics | default (slice "other")) " ")) }}
       {{ end }}
     {{ end }}
   </div>

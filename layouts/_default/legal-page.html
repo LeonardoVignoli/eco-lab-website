@@ -1,1 +1,9 @@
-{{ define "main" }}<main class="container legal-page"><h1>{{ .Title }}</h1><article>{{ .Content }}</article></main>{{ end }}
+{{ define "main" }}
+<main class="container legal-page">
+  <header class="legal-page-heading">
+    <p class="legal-page-label">{{ if eq .Language.Lang "it" }}Informazioni legali{{ else }}Legal information{{ end }}</p>
+    <h1>{{ .Title }}</h1>
+  </header>
+  <article>{{ .Content }}</article>
+</main>
+{{ end }}

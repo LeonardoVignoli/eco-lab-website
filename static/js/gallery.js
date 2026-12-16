@@ -9,7 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const showImage = index => {
       currentIndex = (index + items.length) % items.length;
       image.src = items[currentIndex].querySelector('img').src;
-      caption.textContent = `${currentIndex + 1} / ${items.length}`;
+      image.alt = items[currentIndex].querySelector('img').alt;
+      caption.textContent = `${currentIndex + 1} / ${items.length}${image.alt ? ' — ' + image.alt : ''}`;
     };
 
     const closeDialog = () => {

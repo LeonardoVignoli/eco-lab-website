@@ -53,6 +53,36 @@ The research integrates several monitoring techniques, including:
 - harmonic tracking systems for small individuals;
 - statistical and spatial analyses to estimate home ranges and habitat preferences.
 
+## From the device to the data: fieldwork
+
+These photographs document biologging fieldwork on toads: attaching devices, locating individuals and downloading data in the field. The project uses devices from **[TechnoSmArt (Technosmart Europe), a Rome-based company](https://www.technosmart.eu/)** specialising in wildlife tracking and biologging technology.
+
+### Attaching the device
+
+The device is attached to the toad’s back using the support system visible in the photographs. The two views show its position and attachment points; assessing its effects on the animals remains one of the project’s aims.
+
+<div class="tracking-photo-pair">
+<figure class="tracking-field-photo"><img src="/img/projects/tracking/00-08-applicazione-dispositivo-laterale.jpg" alt="Side view of the device and attachment system on the toad’s back." loading="lazy" decoding="async"><figcaption>Side view of the device and attachment system on the toad’s back.</figcaption></figure><figure class="tracking-field-photo"><img src="/img/projects/tracking/00-09-applicazione-dispositivo-dorsale.jpg" alt="Dorsal view of the device and its attachment points on the toad." loading="lazy" decoding="async"><figcaption>Dorsal view of the device and its attachment points on the toad.</figcaption></figure>
+</div>
+
+### Activation with a magnet
+
+The video shows the device being switched on using a **magnet**. A white light flashes during activation; when it stops flashing and turns off, the device starts recording data.
+
+{{< tracking-activation >}}
+
+{{< tracking-story kind="antenna" >}}
+A directional antenna and receiver are used to search for the radio signal and locate individuals in vegetation, both by day and at night.
+
+The antenna is oriented while moving through the field to follow changes in the signal, using a receiver and headphones. Data are then downloaded to a laptop directly in the field.
+{{< /tracking-story >}}
+
+{{< tracking-story kind="release" >}}
+The clips document toads being released after device attachment and their first movements among logs and vegetation.
+
+The video here shows a toad moving along a log; all three release clips are available in the project gallery.
+{{< /tracking-story >}}
+
 ## Conservation
 
 The information obtained through biologging helps improve the management of natural populations and supports the development of more effective conservation actions. Understanding where animals move, which habitats they use and how they respond to environmental pressures is essential for protecting species increasingly threatened by climate change and habitat loss.
@@ -61,4 +91,4 @@ The information obtained through biologging helps improve the management of natu
 
 ## Gallery
 
-{{< gallery folder="img/projects/tracking" limit="5" galleryUrl="projects/tracking/gallery/" >}}
+{{< gallery folder="img/projects/tracking" captions="tracking_gallery" limit="5" galleryUrl="projects/tracking/gallery/" >}}

@@ -5,6 +5,7 @@ date: 2025-10-06
 author: "LEC – Lab for Ecology & Conservation"
 draft: false
 image: "/img/news/geo-rai3.png"
+image_fit: "contain"
 categories: ["News"]
 news_topics: ["eolizard"]
 tags: ["TV", "Geo", "LIFE Eolizard"]

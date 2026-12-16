@@ -1,0 +1,37 @@
+{{ $it := eq .Page.Language.Lang "it" }}
+{{ $release := eq (.Get "kind") "release" }}
+{{ $data := hugo.Data.tracking_antenna }}
+{{ $title := cond $it "Localizzazione e scaricamento dei dati" "Locating individuals and downloading data" }}
+{{ $photo := "00-15-scaricamento-dati-campo.jpg" }}
+{{ $anchor := "localizzazione-e-scaricamento-dei-dati" }}
+{{ $galleryAnchor := "video-radiotracking" }}
+{{ if $release }}
+  {{ $data = hugo.Data.tracking_releases }}
+  {{ $title = cond $it "Dopo l’applicazione: il rilascio" "After device attachment: release" }}
+  {{ $photo = "00-02-rospo-su-tronco.jpg" }}
+  {{ $anchor = "dopo-lapplicazione-il-rilascio" }}
+  {{ $galleryAnchor = "video-rilasci" }}
+{{ end }}
+{{ $item := index $data 0 }}
+{{ $caption := index $item.caption .Page.Language.Lang }}
+{{ $photoCaption := index (index hugo.Data.tracking_gallery $photo) .Page.Language.Lang }}
+<section class="tracking-story{{ if $release }} tracking-story-release{{ end }}" aria-labelledby="{{ $anchor }}">
+  <div class="tracking-story-copy">
+    <h3 id="{{ $anchor }}">{{ $title }}</h3>
+    {{ .Inner | markdownify }}
+  </div>
+  <div class="tracking-story-media">
+    <figure class="tracking-story-photo">
+      <img src="{{ printf "img/projects/tracking/%s" $photo | relURL }}" alt="{{ $photoCaption }}" loading="lazy" decoding="async">
+      <figcaption>{{ $photoCaption }}</figcaption>
+    </figure>
+  <figure class="tracking-story-video">
+    <video controls playsinline preload="metadata" poster="{{ $item.poster | relURL }}" aria-label="{{ $caption }}">
+      <source src="{{ $item.video | relURL }}" type="video/mp4">
+      <a href="{{ $item.video | relURL }}">{{ if $it }}Apri il video{{ else }}Open video{{ end }}</a>
+    </video>
+    <figcaption>{{ $caption }}</figcaption>
+  </figure>
+  </div>
+  <p class="tracking-story-more"><a href="{{ "projects/tracking/gallery/" | relLangURL }}#{{ $galleryAnchor }}">{{ if $it }}{{ if $release }}Tutti i video dei rilasci{{ else }}Entrambi i video del radiotracciamento{{ end }}{{ else }}{{ if $release }}All release videos{{ else }}Both radio tracking videos{{ end }}{{ end }} →</a></p>
+</section>

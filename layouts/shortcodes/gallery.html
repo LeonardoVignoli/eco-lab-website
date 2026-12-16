@@ -1,4 +1,6 @@
 {{ $folder := .Get "folder" }}
+{{ $captions := dict }}
+{{ with .Get "captions" }}{{ $captions = index hugo.Data . | default dict }}{{ end }}
 {{ $path := printf "static/%s" $folder }}
 {{ $limit := int (.Get "limit" | default 0) }}
 {{ $galleryURL := .Get "galleryUrl" }}
@@ -22,12 +24,14 @@
   </div>
   <div class="gallery-grid">
     {{ range $index, $image := $visibleImages }}
+      {{ $caption := "" }}
+      {{ with index $captions $image.Name }}{{ $caption = index . $.Page.Language.Lang | default "" }}{{ end }}
       {{ $src := printf "/%s/%s" $folder $image.Name | relURL }}
       <button class="gallery-item{{ if eq $index 0 }} gallery-item-featured{{ end }}"
               type="button"
               data-gallery-index="{{ $index }}"
               aria-label="{{ if eq $.Page.Language.Lang "it" }}Apri fotografia{{ else }}Open photo{{ end }} {{ add $index 1 }} {{ if eq $.Page.Language.Lang "it" }}di{{ else }}of{{ end }} {{ len $visibleImages }}">
-        <img class="gallery-img" src="{{ $src }}" alt="" loading="lazy" decoding="async">
+        <img class="gallery-img" src="{{ $src }}" alt="{{ $caption }}" loading="lazy" decoding="async">
       </button>
     {{ end }}
   </div>

@@ -1,0 +1,16 @@
+{{ $items := hugo.Data.tracking_antenna }}
+{{ $preview := .Get "preview" }}
+{{ if $preview }}{{ $items = slice (index $items 0) }}{{ end }}
+<div class="tracking-release-videos{{ if $preview }} tracking-release-preview{{ end }}">
+  {{ range $i, $item := $items }}
+    {{ $video := .video }}{{ $poster := .poster }}
+    <figure>
+      <video controls playsinline preload="metadata" poster="{{ $poster | relURL }}" aria-label="{{ index .caption $.Page.Language.Lang }}">
+        <source src="{{ $video | relURL }}" type="video/mp4">
+        <a href="{{ $video | relURL }}">{{ if eq $.Page.Language.Lang "it" }}Apri il video{{ else }}Open video{{ end }}</a>
+      </video>
+      <figcaption>{{ index .caption $.Page.Language.Lang }}</figcaption>
+    </figure>
+  {{ end }}
+</div>
+{{ if $preview }}<p><a href="{{ "projects/tracking/gallery/" | relLangURL }}#video-radiotracking">{{ if eq .Page.Language.Lang "it" }}Guarda entrambi i video del radiotracciamento nella galleria{{ else }}Watch both radio tracking videos in the gallery{{ end }} →</a></p>{{ end }}

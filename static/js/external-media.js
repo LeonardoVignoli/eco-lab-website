@@ -1,6 +1,6 @@
 "use strict";
 document.addEventListener("DOMContentLoaded", function () {
-  const providers = ["30science.com", "associazionetriton.it", "i.ytimg.com", "www.frontierarieti.com", "www.ilpuntoquotidiano.it", "www.navegnacervia.it", "www.parchilazio.it", "www.rainews.it", "www.raiplay.it", "www.rietinvetrina.it", "www.youtube-nocookie.com"];
+  const providers = ["30science.com", "assets.gds.it", "associazionetriton.it", "cdn.romadailynews.it", "dimages2.corriereobjects.it", "i.ytimg.com", "i2.res.24o.it", "images2.corriereobjects.it", "rivistanatura.com", "statickodami.akamaized.net", "statics.cedscdn.it", "www.aboutpharma.com", "www.e-cology.it", "www.frontierarieti.com", "www.gedistatic.it", "www.giornaledilipari.it", "www.ilpuntoquotidiano.it", "www.navegnacervia.it", "www.parchilazio.it", "www.radioroma.it", "www.radiosubasio.it", "www.rainews.it", "www.raiplay.it", "www.repstatic.it", "www.rietinvetrina.it", "www.youtube-nocookie.com"];
   const key = "lec-external-consent-v2", version = providers.join("|");
   const it = document.documentElement.lang.startsWith("it");
   const t = (a,b) => it ? a : b;

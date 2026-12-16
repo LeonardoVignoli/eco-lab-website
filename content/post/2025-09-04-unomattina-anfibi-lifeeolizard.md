@@ -5,6 +5,7 @@ date: 2025-09-04
 author: "LEC – Lab for Ecology & Conservation"
 draft: false
 image: "/img/news/unomattina-estate.png"
+image_fit: "contain"
 categories: ["News"]
 news_topics: ["eolizard", "bombina", "euproctus"]
 tags: ["TV", "Biodiversità", "Anfibi", "Rettili", "Unomattina", "LIFE Eolizard"]
