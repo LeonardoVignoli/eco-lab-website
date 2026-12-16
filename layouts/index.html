@@ -1,9 +1,9 @@
 {{ define "main" }}
 {{ $lab := .Site.GetPage "section" "lab" }}
 <article>
-  <div class="container">
+  <div class="container lec-wide-page lec-home-page">
     <div class="row">
-      <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 post-container">
+      <div class="col-xs-12 post-container">
         {{ with $lab }}
           {{ .Content }}
         {{ else }}

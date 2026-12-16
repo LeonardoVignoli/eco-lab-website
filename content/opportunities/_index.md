@@ -1,62 +1,27 @@
 ---
 title: "Opportunità"
-description: "Opportunità di tesi, tirocinio e collaborazione nel LEC su ecologia animale, biologging, LIFE EOLIZARD e conservazione della biodiversità."
+description: "Tesi e tirocini per temi di ricerca: dieta, morfologia, tolleranza termica, colore, movimento e conservazione della biodiversità."
+layout: opportunities-wide
 header_image: "/img/headers/opportunities.jpg"
 ---
 
 <div class="lec-opportunities-hero">
-  <p class="lec-home-kicker">Tesi · Tirocini · Formazione sul campo</p>
-  <h2>Opportunità di tesi e tirocinio</h2>
-  <p>Il laboratorio <strong>LEC - Lab for Ecology & Conservation</strong> offre regolarmente opportunità di tesi triennali, tesi magistrali e tirocini curriculari nell'ambito dei progetti di ricerca e conservazione attualmente in corso.</p>
-  <p>Gli studenti possono essere coinvolti in attività di campo, raccolta e analisi dati, monitoraggio della fauna, elaborazioni statistiche e sviluppo di progetti di ricerca originali, con possibilità di collaborare con enti di ricerca, aree protette e partner nazionali e internazionali.</p>
+<p class="lec-home-kicker">Tesi · Tirocini · Formazione</p><h2>Trova il tuo tema di ricerca</h2>
+<p>Al <strong>LEC - Lab for Ecology &amp; Conservation</strong> è possibile costruire percorsi di tesi triennale, magistrale e tirocinio sui temi di ricerca del laboratorio. Campo, laboratorio e analisi dei dati possono essere combinati in funzione del percorso formativo.</p>
+<p>Le proposte sono organizzate per <strong>argomenti</strong>: ciascun tema può essere adattato a più specie, popolazioni e ambienti, soprattutto nell’ambito dello studio di anfibi e rettili. Obiettivi, tecniche, disponibilità e calendario vengono definiti insieme, sulla base dei progetti attivi e degli interessi dello studente.</p>
 </div>
 
 <div class="lec-opportunities-grid">
-  <section class="lec-opportunity-card">
-    <p class="lec-opportunity-label">Conservazione insulare</p>
-    <h2>Conservazione della lucertola delle Eolie</h2>
-    <p>Nell'ambito del progetto europeo <strong>LIFE EOLIZARD</strong>, dedicato alla conservazione della lucertola delle Eolie (<em>Podarcis raffonei</em>), sono disponibili opportunità di tesi e tirocinio su diversi aspetti dell'ecologia e della conservazione delle popolazioni insulari.</p>
-    <h3>Possibili temi</h3>
-    <ul>
-      <li>monitoraggio di popolazioni naturali;</li>
-      <li>ecologia spaziale e utilizzo dell'habitat;</li>
-      <li>effetti delle specie invasive sulla biodiversità insulare;</li>
-      <li>valutazione dell'efficacia degli interventi di conservazione;</li>
-      <li>analisi di dati ecologici e demografici;</li>
-      <li>comunicazione e divulgazione della conservazione.</li>
-    </ul>
-    <p>Le attività possono prevedere periodi di lavoro sul campo nelle Isole Eolie e la partecipazione diretta alle azioni di conservazione del progetto.</p>
-  </section>
-
-  <section class="lec-opportunity-card">
-    <p class="lec-opportunity-label">Ecologia del movimento</p>
-    <h2>Biologging in anfibi e rettili</h2>
-    <p>Il laboratorio sviluppa e applica tecniche innovative di biologging e animal tracking per lo studio dell'ecologia di anfibi e rettili.</p>
-    <h3>Possibili attività</h3>
-    <ul>
-      <li>radiotelemetria VHF;</li>
-      <li>utilizzo di accelerometri, magnetometri e dispositivi GPS;</li>
-      <li>analisi dei movimenti e dell'uso dello spazio;</li>
-      <li>studio dei comportamenti e dei ritmi di attività;</li>
-      <li>sviluppo e validazione di metodologie di monitoraggio per piccoli vertebrati;</li>
-      <li>applicazioni del biologging alla conservazione delle specie minacciate.</li>
-    </ul>
-    <p>Gli studenti interessati avranno la possibilità di acquisire competenze pratiche e analitiche sempre più richieste nell'ambito dell'ecologia del movimento e della conservazione della fauna selvatica.</p>
-  </section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecologia trofica</p><h2>Dieta e specializzazione alimentare</h2><p>Studio della dieta di anfibi e rettili e delle differenze nell’uso delle risorse tra individui, sessi, popolazioni e ambienti.</p><ul><li>Analisi dei resti alimentari nei campioni fecali</li><li>Composizione della dieta, ampiezza della nicchia e durezza delle prede</li><li>Relazioni tra alimentazione, habitat e prestazioni funzionali</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecologia funzionale</p><h2>Morfologia e prestazioni</h2><p>Analisi della variabilità morfologica di anfibi e rettili e delle relazioni tra forma, dimensioni e funzione.</p><ul><li>Misure corporee e morfometria</li><li>Forza del morso e altre prestazioni funzionali</li><li>Confronti tra sessi, popolazioni insulari e continentali</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecofisiologia</p><h2>Tolleranza termica e cambiamenti ambientali</h2><p>Studio delle risposte di anfibi e rettili alla temperatura, delle capacità di acclimatazione e delle differenze tra ambienti.</p><ul><li>Misure delle temperature corporee e ambientali</li><li>Preferenze termiche, tolleranza e plasticità</li><li>Relazioni tra condizioni termiche, attività e sviluppo</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Colorimetria</p><h2>Colore e variabilità del fenotipo</h2><p>Studio della colorazione di anfibi e rettili e delle sue relazioni con caratteristiche individuali e condizioni ambientali.</p><ul><li>Fotografia standardizzata e analisi del colore</li><li>Variabilità tra individui, sessi e popolazioni</li><li>Relazioni con morfologia, ecologia e stato degli animali</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecologia del movimento</p><h2>Biologging e uso dello spazio</h2><p>Ricostruzione dei movimenti, dei ritmi di attività e dell’uso dell’habitat in anfibi e rettili.</p><ul><li>Radiotelemetria e dispositivi di tracciamento adatti agli animali studiati</li><li>Accelerometri, magnetometri e analisi dei comportamenti</li><li>Elaborazioni spaziali e applicazioni alla conservazione</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Popolazioni e comunità</p><h2>Monitoraggio della biodiversità</h2><p>Studio della distribuzione, dell’abbondanza e delle relazioni tra specie in ambienti terrestri e acquatici.</p><ul><li>Censimenti, transetti e riconoscimento individuale</li><li>Modelli di presenza, rilevabilità e abbondanza</li><li>Analisi dell’uso dell’habitat e delle variazioni nel tempo</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Conservazione</p><h2>Gestione degli habitat e valutazione degli interventi</h2><p>Valutazione delle azioni di conservazione attraverso il confronto tra condizioni ambientali e risposte delle popolazioni.</p><ul><li>Monitoraggio di habitat e siti riproduttivi</li><li>Allevamento conservazionistico e monitoraggi dei rilasci nei progetti attivi</li><li>Valutazione di ripristini ambientali e misure di gestione</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Invasioni biologiche</p><h2>Specie invasive e interazioni ecologiche</h2><p>Studio delle interazioni tra specie native e introdotte e delle conseguenze per le comunità animali.</p><ul><li>Coesistenza, competizione e utilizzo delle risorse</li><li>Confronti tra siti e popolazioni</li><li>Monitoraggio e valutazione delle strategie di gestione</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Metodi molecolari</p><h2>DNA ambientale e genetica di popolazione</h2><p>Applicazione di strumenti molecolari al monitoraggio della biodiversità e allo studio delle popolazioni.</p><ul><li>Campionamento di eDNA in ambienti acquatici</li><li>Integrazione tra rilevamenti sul campo e dati molecolari</li><li>Analisi della diversità e della struttura genetica</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecotossicologia</p><h2>Bioindicatori e risposte agli inquinanti</h2><p>Studio degli effetti delle pressioni ambientali sugli organismi, in collegamento con i progetti di biomonitoraggio del laboratorio.</p><ul><li>Confronti tra condizioni di esposizione</li><li>Risposte fenotipiche, comportamentali e molecolari</li><li>Analisi di dati sperimentali e indicatori di stress</li></ul></section>
 </div>
-<div class="lec-opportunities-more">
-  <div>
-    <p class="lec-home-kicker">Altri percorsi possibili</p>
-    <h2>Sei più interessato ad altri progetti?</h2>
-    <p>Oltre a LIFE EOLIZARD e biologging, il laboratorio segue diversi progetti su conservazione, specie invasive, genetica di popolazione, eDNA, ecologia trofica e monitoraggio della biodiversità.</p>
-  </div>
-  <a href="/projects/">Guarda tutti i progetti</a>
-</div>
-<div class="lec-opportunities-apply">
-  <div>
-    <p class="lec-home-kicker">Come candidarsi</p>
-    <h2>Scrivici con un breve profilo e i tuoi interessi</h2>
-    <p>Gli studenti interessati sono invitati a contattare il laboratorio allegando una breve descrizione dei propri interessi scientifici. Le attività vengono concordate in base agli interessi dello studente, alle tempistiche disponibili e ai progetti attivi del laboratorio.</p>
-  </div>
-  <a href="mailto:leonardo.vignoli@uniroma3.it">leonardo.vignoli@uniroma3.it</a>
-</div>
+<div class="lec-opportunities-more"><div><p class="lec-home-kicker">Dai temi ai progetti</p><h2>Esplora le ricerche del laboratorio</h2><p>I progetti mostrano i contesti in cui sviluppiamo queste domande di ricerca e le collaborazioni con università, aree protette e partner nazionali e internazionali.</p></div><a href="/projects/">Guarda tutti i progetti</a></div>
+<div class="lec-opportunities-apply"><div><p class="lec-home-kicker">Come candidarsi</p><h2>Raccontaci i tuoi interessi</h2><p>Scrivici indicando il corso di studi, il tipo di percorso che cerchi, gli argomenti che ti interessano e il periodo disponibile. Concorderemo un tema e attività compatibili con il tuo percorso e con le ricerche in corso.</p></div><a href="mailto:leonardo.vignoli@uniroma3.it">leonardo.vignoli@uniroma3.it</a></div>

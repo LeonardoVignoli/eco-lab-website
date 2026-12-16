@@ -1,64 +1,27 @@
 ---
 title: "Opportunities"
-description: "Thesis, internship and collaboration opportunities at the LEC Lab in animal ecology, biologging, LIFE EOLIZARD and biodiversity conservation."
+description: "Theses and internships by research topic: diet, morphology, thermal tolerance, colour, movement and biodiversity conservation."
+layout: opportunities-wide
 header_image: "/img/headers/opportunities.jpg"
 ---
 
 <div class="lec-opportunities-hero">
-  <p class="lec-home-kicker">Theses · Internships · Field training</p>
-  <h2>Opportunities for BSc, MSc Theses and Internships</h2>
-  <p>The <strong>LEC - Lab for Ecology & Conservation</strong> regularly offers opportunities for BSc and MSc theses, as well as curricular internships, within its ongoing research and conservation projects.</p>
-  <p>Students may be involved in fieldwork, ecological monitoring, data collection and analysis, wildlife surveys, statistical analyses, and the development of independent research projects. Activities are often carried out in collaboration with research institutions, protected areas, and national and international conservation partners.</p>
+<p class="lec-home-kicker">Theses · Internships · Training</p><h2>Find your research topic</h2>
+<p>At the <strong>LEC - Lab for Ecology &amp; Conservation</strong>, BSc and MSc theses and internships can be developed around the laboratory’s research themes, combining fieldwork, laboratory work and data analysis.</p>
+<p>These are <strong>research topics</strong> that can be adapted to different species, populations and environments, particularly amphibians and reptiles. Objectives, methods, availability and timing are agreed together according to active projects and the student’s interests.</p>
 </div>
 
 <div class="lec-opportunities-grid">
-  <section class="lec-opportunity-card">
-    <p class="lec-opportunity-label">Island conservation</p>
-    <h2>Conservation of the Aeolian Wall Lizard</h2>
-    <p>Within the framework of the European project <strong>LIFE EOLIZARD</strong>, dedicated to the conservation of the Aeolian wall lizard (<em>Podarcis raffonei</em>), thesis and internship opportunities are available on a variety of topics related to island ecology and conservation biology.</p>
-    <h3>Potential topics</h3>
-    <ul>
-      <li>population monitoring and demographic analyses;</li>
-      <li>spatial ecology and habitat use;</li>
-      <li>impacts of invasive species on island biodiversity;</li>
-      <li>evaluation of conservation actions and management strategies;</li>
-      <li>ecological and demographic data analysis;</li>
-      <li>science communication and conservation outreach.</li>
-    </ul>
-    <p>Activities may include fieldwork in the Aeolian Islands and direct participation in conservation actions implemented within the LIFE project.</p>
-  </section>
-
-  <section class="lec-opportunity-card">
-    <p class="lec-opportunity-label">Movement ecology</p>
-    <h2>Biologging and Animal Tracking in Amphibians and Reptiles</h2>
-    <p>The lab develops and applies innovative biologging and animal-tracking techniques to investigate the ecology and behaviour of amphibians and reptiles.</p>
-    <h3>Potential activities</h3>
-    <ul>
-      <li>VHF radiotelemetry;</li>
-      <li>use of accelerometers, magnetometers and GPS devices;</li>
-      <li>movement ecology and space-use analyses;</li>
-      <li>activity patterns and behavioural ecology;</li>
-      <li>development and validation of tracking methodologies for small vertebrates;</li>
-      <li>applications of biologging technologies to wildlife conservation.</li>
-    </ul>
-    <p>Students will have the opportunity to acquire practical and analytical skills that are increasingly valuable in the fields of movement ecology, wildlife monitoring and conservation science.</p>
-  </section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Trophic ecology</p><h2>Diet and food specialisation</h2><p>Study amphibian and reptile diets and differences in resource use among individuals, sexes, populations and habitats.</p><ul><li>Analysis of prey remains in faecal samples</li><li>Diet composition, niche breadth and prey hardness</li><li>Relationships between feeding, habitat and functional performance</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Functional ecology</p><h2>Morphology and performance</h2><p>Explore variation in amphibian and reptile morphology and relationships between shape, size and function.</p><ul><li>Body measurements and morphometrics</li><li>Bite force and other functional performance traits</li><li>Comparisons between sexes, island and mainland populations</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecophysiology</p><h2>Thermal tolerance and environmental change</h2><p>Investigate amphibian and reptile responses to temperature, acclimation capacity and differences among environments.</p><ul><li>Body and environmental temperature measurements</li><li>Thermal preferences, tolerance and plasticity</li><li>Links between thermal conditions, activity and development</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Colour analysis</p><h2>Colour and phenotypic variation</h2><p>Study amphibian and reptile colouration in relation to individual traits and environmental conditions.</p><ul><li>Standardised photography and colour analysis</li><li>Variation among individuals, sexes and populations</li><li>Relationships with morphology, ecology and animal condition</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Movement ecology</p><h2>Biologging and space use</h2><p>Reconstruct movements, activity patterns and habitat use in amphibians and reptiles.</p><ul><li>Radiotelemetry and tracking devices suited to the study animals</li><li>Accelerometers, magnetometers and behavioural analysis</li><li>Spatial analysis and conservation applications</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Populations and communities</p><h2>Biodiversity monitoring</h2><p>Study distribution, abundance and species relationships in terrestrial and aquatic habitats.</p><ul><li>Surveys, transects and individual identification</li><li>Occurrence, detectability and abundance models</li><li>Habitat use and changes over time</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Conservation</p><h2>Habitat management and intervention assessment</h2><p>Evaluate conservation actions by linking environmental conditions with population responses.</p><ul><li>Monitoring habitats and breeding sites</li><li>Conservation breeding and release monitoring within active projects</li><li>Assessment of habitat restoration and management measures</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Biological invasions</p><h2>Invasive species and ecological interactions</h2><p>Investigate interactions between native and introduced species and their consequences for animal communities.</p><ul><li>Coexistence, competition and resource use</li><li>Comparisons among sites and populations</li><li>Monitoring and assessment of management strategies</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Molecular methods</p><h2>Environmental DNA and population genetics</h2><p>Apply molecular tools to biodiversity monitoring and population research.</p><ul><li>Aquatic environmental DNA sampling</li><li>Integration of field surveys and molecular data</li><li>Analysis of genetic diversity and population structure</li></ul></section>
+<section class="lec-opportunity-card"><p class="lec-opportunity-label">Ecotoxicology</p><h2>Bioindicators and responses to pollutants</h2><p>Study how environmental pressures affect organisms through the laboratory’s biomonitoring projects.</p><ul><li>Comparisons among exposure conditions</li><li>Phenotypic, behavioural and molecular responses</li><li>Experimental data analysis and stress indicators</li></ul></section>
 </div>
-
-<div class="lec-opportunities-more">
-  <div>
-    <p class="lec-home-kicker">Other possible paths</p>
-    <h2>Interested in other projects?</h2>
-    <p>Beyond LIFE EOLIZARD and biologging, the lab works on several projects involving conservation, invasive species, population genetics, eDNA, trophic ecology and biodiversity monitoring.</p>
-  </div>
-  <a href="/en/projects/">Explore all projects</a>
-</div>
-
-<div class="lec-opportunities-apply">
-  <div>
-    <p class="lec-home-kicker">How to apply</p>
-    <h2>Get in touch with a short description of your interests</h2>
-    <p>Students interested in joining the laboratory are encouraged to contact us with a brief description of their scientific interests. Research activities and thesis topics are defined according to the student's interests, available timing and the ongoing projects of the laboratory.</p>
-  </div>
-  <a href="mailto:leonardo.vignoli@uniroma3.it">leonardo.vignoli@uniroma3.it</a>
-</div>
+<div class="lec-opportunities-more"><div><p class="lec-home-kicker">From topics to projects</p><h2>Explore the laboratory’s research</h2><p>Our projects show where these research questions are being explored, in collaboration with universities, protected areas and national and international partners.</p></div><a href="/en/projects/">Explore all projects</a></div>
+<div class="lec-opportunities-apply"><div><p class="lec-home-kicker">How to apply</p><h2>Tell us about your interests</h2><p>Get in touch with your degree programme, the type of placement or thesis you are seeking, your preferred topics and your availability. We will discuss a topic and activities suited to your training and ongoing research.</p></div><a href="mailto:leonardo.vignoli@uniroma3.it">leonardo.vignoli@uniroma3.it</a></div>

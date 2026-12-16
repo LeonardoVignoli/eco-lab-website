@@ -1058,3 +1058,55 @@ body.research header.intro-header{
 .eolizard-video-teaser p { margin: 0; }
 .eolizard-video-teaser > a { flex-shrink: 0; font-weight: 700; color: #245c46; }
 @media (max-width: 600px) { .eolizard-video-grid { grid-template-columns: 1fr; } .eolizard-video-teaser { flex-direction: column; align-items: flex-start; padding: 18px; } }
+
+/* News category filters share the project filter controls. */
+.news-listing [data-news-item][hidden], .news-listing [data-news-archive-heading][hidden] { display: none !important; }
+.news-filters { margin: 24px 0 12px; }
+.news-filter-status { min-height: 1.5em; margin: 0 0 12px; font-size: 14px; color: #52675d; }
+
+/* Wider reading area for the home and opportunities pages. */
+.container.lec-wide-page { width: calc(100% - 64px); max-width: 1360px; margin-right: auto; margin-left: auto; padding-left: 0; padding-right: 0; }
+.lec-wide-page .post-container { width: 100%; max-width: none; margin: 0; padding-left: 0; padding-right: 0; }
+.lec-home-page > .row { margin-left: 0; margin-right: 0; }
+.lec-opportunities-page { padding-bottom: 36px; }
+.lec-wide-page .lec-home-card p { font-size: 16px; }
+@media (max-width: 760px) { .container.lec-wide-page { width: calc(100% - 32px); } }
+
+/* Privacy: optional third-party media require a deliberate loading choice. */
+.legal-page { max-width: 1000px; padding-bottom: 48px; line-height: 1.75; }
+.legal-page h2 { margin-top: 32px; }
+.site-owner-note { font-size: 13px; color: #53675c; text-align: center; }
+.legal-links { display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: center; font-size: 13px; }
+.legal-links button { border: 0; background: none; padding: 0; color: #245c46; text-decoration: underline; }
+.external-reset-status { font-size: 13px; text-align: center; }
+.external-media { display: flex; position: relative; align-items: center; justify-content: center; min-width: 0; background: #eef4f0; color: #203d30; }
+.external-media-notice { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px; font-size: 13px; line-height: 1.45; }
+.external-media-notice[hidden] { display: none !important; }
+.external-media-notice small { font-size: 12px; }
+.external-media-notice button { border: 1px solid #245c46; border-radius: 6px; background: #fff; color: #173f32; padding: 8px 10px; white-space: normal; }
+.external-media button:focus-visible, .legal-links button:focus-visible { outline: 3px solid #c57c16; outline-offset: 3px; }
+.external-media-image.is-loaded { aspect-ratio: 16 / 9; overflow: hidden; }
+.external-media-image > img { display: block; width: 100% !important; height: 100% !important; object-fit: contain; margin: 0 !important; max-height: 100% !important; }
+.external-media-video { min-height: 260px; }
+.external-media-video.is-loaded { aspect-ratio: 16 / 9; min-height: 0; }
+.external-media-video iframe { width: 100%; height: 100%; position: absolute; inset: 0; border: 0; }
+.press-card { grid-template-columns: minmax(0, 1fr); }
+.press-card .external-media-image.is-loaded { max-height: 250px; }
+.press-card-body strong a { color: inherit; }
+.eolizard-video-card .external-media { width: 100%; }
+
+/* A single site-wide choice, with equal accept/reject controls. */
+.privacy-banner { position: fixed; z-index: 10000; left: 16px; right: 16px; bottom: 16px; max-width: 1000px; margin: auto; padding: 22px 26px; border: 1px solid #819d8f; border-radius: 12px; box-shadow: 0 4px 28px #0003; background: #fff; color: #203d30; max-height: 80vh; overflow-y: auto; font-size: 15px; line-height: 1.5; }
+.privacy-banner[hidden], .privacy-providers[hidden] { display: none !important; }
+.privacy-banner h2 { font-size: 22px; margin: 0 32px 12px 0; }
+.privacy-banner p { margin: 0 0 10px; }
+.privacy-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.privacy-banner button { border: 1px solid #245c46; border-radius: 6px; background: #fff; color: #173f32; padding: 10px 18px; font-size: 15px; cursor: pointer; }
+.privacy-actions > button { flex: 1; min-width: 140px; font-weight: 700; }
+.privacy-banner button:focus-visible, .privacy-banner input:focus-visible { outline: 3px solid #c57c16; outline-offset: 3px; }
+.privacy-banner .privacy-close { position: absolute; right: 12px; top: 8px; padding: 4px 12px; font-size: 23px; border: 0; }
+.privacy-providers { margin-top: 18px; border: 1px solid #c8dcd1; padding: 14px; }
+.privacy-providers label { display: block; font-size: 14px; overflow-wrap: anywhere; }
+.privacy-providers input { margin-right: 8px; }
+.privacy-providers > button { margin-top: 12px; }
+@media(max-width:600px) { .privacy-banner { left: 8px; right: 8px; bottom: 8px; padding: 18px; font-size: 14px; } .privacy-actions { gap: 8px; } }

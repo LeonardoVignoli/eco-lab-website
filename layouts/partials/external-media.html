@@ -1,0 +1,11 @@
+{{ $it := eq .lang "it" }}
+{{ $provider := (urls.Parse .url).Host }}
+<span class="external-media external-media-{{ .type }}" data-external-media data-external-kind="{{ .type }}" data-external-url="{{ .url | safeURL }}" data-external-title="{{ .title }}">
+  <span class="external-media-notice">
+    <strong>{{ if eq .type "video" }}{{ if $it }}Video esterno{{ else }}External video{{ end }}{{ else }}{{ if $it }}Immagine esterna{{ else }}External image{{ end }}{{ end }}</strong>
+    <span>{{ if $it }}Fornitore:{{ else }}Provider:{{ end }} {{ $provider }}</span>
+    <small>{{ if $it }}Contenuto bloccato in base alle preferenze privacy.{{ else }}Content blocked according to your privacy preferences.{{ end }}</small>
+    <a href="{{ "privacy/" | relLangURL }}">{{ if $it }}Informazioni privacy{{ else }}Privacy information{{ end }}</a>
+    <button type="button" data-load-external>{{ if $it }}Gestisci preferenze{{ else }}Manage preferences{{ end }}</button>
+  </span>
+</span>

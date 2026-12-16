@@ -1,4 +1,4 @@
 ---
-title: "News e media"
+title: "News"
 layout: "news-redirect"
 ---

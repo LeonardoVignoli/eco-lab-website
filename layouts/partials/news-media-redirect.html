@@ -1,5 +1,5 @@
 {{ $target := "media/" | relLangURL }}
 <!doctype html><html lang="{{ .Language.Lang }}"><head>
-<meta charset="utf-8"><title>{{ if eq .Language.Lang "it" }}News e media{{ else }}News &amp; media{{ end }}</title>
+<meta charset="utf-8"><title>{{ if eq .Language.Lang "it" }}News{{ else }}News{{ end }}</title>
 <link rel="canonical" href="{{ $target | absURL }}"><meta http-equiv="refresh" content="0; url={{ $target }}">
-</head><body><a href="{{ $target }}">{{ if eq .Language.Lang "it" }}Vai a News e media{{ else }}Go to News &amp; media{{ end }}</a></body></html>
+</head><body><a href="{{ $target }}">{{ if eq .Language.Lang "it" }}Vai a News{{ else }}Go to News{{ end }}</a></body></html>

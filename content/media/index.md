@@ -1,5 +1,5 @@
 ---
-title: "News e media"
+title: "News"
 description: "Notizie dal laboratorio, articoli, interviste e servizi televisivi sulle nostre attività di ricerca e conservazione."
 summary: "Notizie dal laboratorio, articoli, interviste e servizi televisivi sulle nostre attività di ricerca e conservazione."
 layout: "news-media"

@@ -1,10 +1,11 @@
-<a class="press-card" href="{{ .item.url | safeURL }}" target="_blank" rel="noopener">
-  <span class="press-card-image">
-    <img src="{{ .item.image | safeURL }}" alt="" loading="lazy" decoding="async">
-  </span>
+{{ $title := .item.title }}
+{{ $description := .item.description }}
+{{ if eq .lang "en" }}{{ $title = .item.title_en | default $title }}{{ $description = .item.description_en | default $description }}{{ end }}
+<article class="press-card"{{ with .category }} data-news-item data-news-category="{{ . }}"{{ end }}>
+  {{ partial "external-media.html" (dict "url" .item.image "title" $title "lang" .lang "type" "image") }}
   <span class="press-card-body">
-    <strong>{{ if and (eq .lang "en") .item.title_en }}{{ .item.title_en }}{{ else }}{{ .item.title }}{{ end }}</strong>
-    <small>{{ if and (eq .lang "en") .item.description_en }}{{ .item.description_en }}{{ else }}{{ .item.description }}{{ end }}</small>
-    <span class="press-card-link">{{ if eq .lang "it" }}Apri l'articolo{{ else }}Open article{{ end }} ↗</span>
+    <strong><a href="{{ .item.url | safeURL }}" target="_blank" rel="noopener noreferrer">{{ $title }}</a></strong>
+    <small>{{ $description }}</small>
+    <a class="press-card-link" href="{{ .item.url | safeURL }}" target="_blank" rel="noopener noreferrer">{{ if eq .lang "it" }}Apri l’articolo{{ else }}Open article{{ end }} ↗</a>
   </span>
-</a>
+</article>

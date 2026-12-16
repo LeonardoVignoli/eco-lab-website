@@ -6,6 +6,7 @@ author: "LEC – Lab for Ecology & Conservation"
 draft: false
 image: "/img/news/geo-rai3.png"
 categories: ["News"]
+news_topics: ["eolizard"]
 tags: ["TV", "Geo", "LIFE Eolizard"]
 type: "post"
 summary: " "

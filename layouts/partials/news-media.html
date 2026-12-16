@@ -2,19 +2,27 @@
 {{ $posts := where .Site.RegularPages "Section" "post" }}
 {{ $coverage := hugo.Data.eolizard_press | append hugo.Data.bombina_press }}
 {{ $coveredURLs := slice }}
-<section class="press-coverage">
-  {{ partial "eolizard-updates.html" . }}
-  <aside class="eolizard-video-teaser">
+<section class="press-coverage news-listing" data-news-listing>
+  <div class="project-filters news-filters" role="group" aria-label="{{ if $isIt }}Filtra le notizie per categoria{{ else }}Filter news by category{{ end }}">
+    <button class="project-filter is-active" type="button" data-news-filter="all" aria-pressed="true">{{ if $isIt }}Tutte{{ else }}All{{ end }}</button>
+    <button class="project-filter" type="button" data-news-filter="eolizard" aria-pressed="false">LIFE EOLIZARD</button>
+    <button class="project-filter" type="button" data-news-filter="bombina" aria-pressed="false">{{ if $isIt }}Ululone appenninico{{ else }}Apennine yellow-bellied toad{{ end }}</button>
+    <button class="project-filter" type="button" data-news-filter="euproctus" aria-pressed="false">{{ if $isIt }}Euprotto sardo{{ else }}Sardinian brook newt{{ end }}</button>
+    <button class="project-filter" type="button" data-news-filter="other" aria-pressed="false">{{ if $isIt }}Altre ricerche{{ else }}Other research{{ end }}</button>
+  </div>
+  <p class="news-filter-status" data-news-status role="status" aria-live="polite"></p>
+  <div data-news-item data-news-category="eolizard">{{ partial "eolizard-updates.html" . }}</div>
+  <aside class="eolizard-video-teaser" data-news-item data-news-category="eolizard">
     <div><h2>{{ if $isIt }}LIFE EOLIZARD in video{{ else }}LIFE EOLIZARD on video{{ end }}</h2>
     <p>{{ if $isIt }}Nove video di Triton World raccontano le attività del progetto, dal lavoro sugli scogli al Bioparco di Roma.{{ else }}Nine Triton World videos follow the project, from fieldwork on the islets to Bioparco di Roma.{{ end }}</p></div>
     <a href="{{ "projects/eolizard/" | relLangURL }}#video-dal-progetto">{{ if $isIt }}Guarda i video{{ else }}Watch the videos{{ end }} →</a>
   </aside>
-  <h2>{{ if $isIt }}Altre notizie e rassegna stampa{{ else }}More news and media coverage{{ end }}</h2>
-  <div class="press-grid">
+  <h2 data-news-archive-heading>{{ if $isIt }}Notizie e aggiornamenti{{ else }}News and updates{{ end }}</h2>
+  <div class="press-grid" data-news-archive>
     {{ range $posts.ByDate.Reverse }}
       {{ $post := . }}
       {{ with .Params.externalLink }}{{ $coveredURLs = $coveredURLs | append . }}{{ end }}
-      <a class="press-card" href="{{ .RelPermalink }}">
+      <a class="press-card" href="{{ .RelPermalink }}" data-news-item data-news-category="{{ delimit (.Params.news_topics | default (slice "other")) " " }}">
         <span class="press-card-image"><img src="{{ .Params.image | relURL }}" alt="" loading="lazy" decoding="async"></span>
         <span class="press-card-body">
           <strong>{{ .Title }}</strong>
@@ -29,12 +37,39 @@
     {{ end }}
     {{ range $coverage }}
       {{ if not (in $coveredURLs .url) }}
-        {{ partial "press-card.html" (dict "item" . "lang" $.Language.Lang) }}
+        {{ partial "press-card.html" (dict "item" . "lang" $.Language.Lang "category" (delimit (.news_topics | default (slice "other")) " ")) }}
       {{ end }}
     {{ end }}
   </div>
-  <p class="press-source">
+  <p class="press-source" data-news-item data-news-category="eolizard">
     {{ if $isIt }}Rassegna stampa LIFE EOLIZARD tratta dal{{ else }}LIFE EOLIZARD media coverage sourced from the{{ end }}
     <a href="https://associazionetriton.it/progetti/life-eolizard-salvaguardia-lucertola-eolie/" target="_blank" rel="noopener">{{ if $isIt }}sito LIFE EOLIZARD di Triton ETS{{ else }}Triton ETS LIFE EOLIZARD website{{ end }}</a>.
   </p>
 </section>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("[data-news-listing]").forEach(function (listing) {
+    const buttons = listing.querySelectorAll("[data-news-filter]");
+    const items = listing.querySelectorAll("[data-news-item]");
+    const archive = listing.querySelector("[data-news-archive]");
+    const heading = listing.querySelector("[data-news-archive-heading]");
+    const status = listing.querySelector("[data-news-status]");
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        const category = button.dataset.newsFilter;
+        buttons.forEach(function (other) {
+          const active = other === button;
+          other.classList.toggle("is-active", active);
+          other.setAttribute("aria-pressed", String(active));
+        });
+        items.forEach(function (item) {
+          item.hidden = category !== "all" && !item.dataset.newsCategory.split(" ").includes(category);
+        });
+        heading.hidden = !Array.from(archive.querySelectorAll("[data-news-item]")).some(function (item) { return !item.hidden; });
+        status.textContent = {{ if $isIt }}"Categoria selezionata: "{{ else }}"Selected category: "{{ end }} + button.textContent.trim();
+      });
+    });
+  });
+});
+</script>

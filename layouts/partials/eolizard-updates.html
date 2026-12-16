@@ -5,15 +5,15 @@
   <h2 id="eolizard-updates-title">{{ index .title $lang }}</h2>
   <div class="press-grid">
     {{ range .featured }}
-      <a class="press-card eolizard-featured-card" href="{{ .url | safeURL }}" target="_blank" rel="noopener">
-        <span class="eolizard-featured-image"><img src="{{ .image | safeURL }}" alt="{{ if eq $lang "it" }}Lucertola delle Eolie{{ else }}Aeolian wall lizard{{ end }}" loading="lazy" decoding="async"></span>
+      <article class="press-card eolizard-featured-card">
+        {{ partial "external-media.html" (dict "url" .image "title" (index .title $lang) "lang" $lang "type" "image") }}
         <span class="press-card-body">
           <small class="eolizard-featured-source">{{ .source }} · {{ .date }}</small>
-          <strong>{{ index .title $lang }}</strong>
+          <strong><a href="{{ .url | safeURL }}" target="_blank" rel="noopener noreferrer">{{ index .title $lang }}</a></strong>
           <small>{{ index .description $lang }}</small>
-          <span class="press-card-link">{{ if eq $lang "it" }}Leggi su{{ else }}Read on{{ end }} {{ .source }} ↗</span>
+          <a class="press-card-link" href="{{ .url | safeURL }}" target="_blank" rel="noopener noreferrer">{{ if eq $lang "it" }}Leggi su{{ else }}Read on{{ end }} {{ .source }} ↗</a>
         </span>
-      </a>
+      </article>
     {{ end }}
   </div>
   <details class="eolizard-related">

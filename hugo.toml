@@ -56,7 +56,7 @@ tag = "tags"
   leancloud_app_key = ""
 
   # algolia site search
-  algolia_search = true
+  algolia_search = false
   algolia_appId = ""
   algolia_indexName = ""
   algolia_apiKey = ""
@@ -83,7 +83,7 @@ tag = "tags"
 
   # Artalk comments
   # Follow https://artalk.js.org/ to set up your own server
-  artalk_enable = true
+  artalk_enable = false
   artalk_server = "https://xxx.xxx.com"
   artalk_site = "xxx blog"
 
@@ -117,7 +117,7 @@ title = "LEC - Lab for Ecology & Conservation"
   weight = 4
 
   [[languages.it.menu.main]]
-  name = "News e media"
+  name = "News"
   pageRef = "/media"
   weight = 5
 
@@ -148,7 +148,7 @@ title = "LEC - Lab for Ecology & Conservation"
   weight = 4
 
   [[languages.en.menu.main]]
-  name = "News & media"
+  name = "News"
   pageRef = "/media"
   weight = 5
 
